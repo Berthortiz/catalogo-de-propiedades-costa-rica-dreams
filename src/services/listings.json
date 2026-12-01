@@ -3922,9 +3922,9 @@
         },
         {
             "id": 30,
-            "title": "Casa de lujo con jardín en Heredia",
-            "address": "Heredia, Costa Rica",
-            "city": "Heredia",
+            "title": "Casa de lujo con jardín en Escazú",
+            "address": "Escazú, San José, Costa Rica",
+            "city": "Escazú",
             "listingType": "rent",
             "price": {
                 "amount": 3000,
@@ -3976,7 +3976,7 @@
                 }
             ],
             "description": {
-                "summary": "Casa de lujo en Heredia con amplio jardín, cuatro habitaciones, 3.5 baños, cinco espacios de parqueo y áreas generosas para disfrutar en familia.",
+                "summary": "Casa de lujo en Escazú con amplio jardín, cuatro habitaciones, 3.5 baños, cinco espacios de parqueo y áreas generosas para disfrutar en familia.",
                 "sections": [
                     {
                         "title": "Áreas sociales y cocina",
@@ -4005,8 +4005,8 @@
             },
             "agent": null,
             "images": [
-                "/images/properties/casa-delujo-jardin/photo_1_2026-11-30_23-09-25.jpg",
                 "/images/properties/casa-delujo-jardin/photo_2_2026-11-30_23-09-26.jpg",
+                "/images/properties/casa-delujo-jardin/photo_1_2026-11-30_23-09-25.jpg",
                 "/images/properties/casa-delujo-jardin/photo_3_2026-11-30_23-09-26.jpg",
                 "/images/properties/casa-delujo-jardin/photo_4_2026-11-30_23-09-26.jpg",
                 "/images/properties/casa-delujo-jardin/photo_5_2026-11-30_23-09-26.jpg",
@@ -4129,12 +4129,12 @@
             },
             "agent": null,
             "images": [
+                "/images/properties/casa-cama-azul/photo_6_2026-11-30_23-14-38.jpg",
                 "/images/properties/casa-cama-azul/photo_1_2026-11-30_23-14-37.jpg",
                 "/images/properties/casa-cama-azul/photo_2_2026-11-30_23-14-38.jpg",
                 "/images/properties/casa-cama-azul/photo_3_2026-11-30_23-14-38.jpg",
                 "/images/properties/casa-cama-azul/photo_4_2026-11-30_23-14-38.jpg",
                 "/images/properties/casa-cama-azul/photo_5_2026-11-30_23-14-38.jpg",
-                "/images/properties/casa-cama-azul/photo_6_2026-11-30_23-14-38.jpg",
                 "/images/properties/casa-cama-azul/photo_7_2026-11-30_23-14-38.jpg",
                 "/images/properties/casa-cama-azul/photo_8_2026-11-30_23-14-38.jpg",
                 "/images/properties/casa-cama-azul/photo_9_2026-11-30_23-14-38.jpg",
@@ -4154,9 +4154,9 @@
         },
         {
             "id": 32,
-            "title": "Casa en condominio con terraza y jardín en Heredia",
-            "address": "Heredia, Costa Rica",
-            "city": "Heredia",
+            "title": "Casa en condominio con terraza y jardín en Santa Ana",
+            "address": "Santa Ana, San José, Costa Rica",
+            "city": "Santa Ana",
             "listingType": "rent",
             "price": {
                 "amount": 1900,
@@ -4226,7 +4226,7 @@
                 }
             ],
             "description": {
-                "summary": "Casa de tres habitaciones en condominio en Heredia, con 194.5 m² de construcción —incluida una terraza de 22 m²—, terreno de 204 m² y jardín privado de 40 m². Alquiler mensual de USD 1.900.",
+                "summary": "Casa de tres habitaciones en condominio en Santa Ana, con 194.5 m² de construcción —incluida una terraza de 22 m²—, terreno de 204 m² y jardín privado de 40 m². Alquiler mensual de USD 1.900.",
                 "sections": [
                     {
                         "title": "Planta baja",
@@ -4396,9 +4396,9 @@
             },
             "agent": null,
             "images": [
+                "/images/properties/casa-3/photo_3_2026-11-30_23-19-38.jpg",
                 "/images/properties/casa-3/photo_1_2026-11-30_23-19-38.jpg",
-                "/images/properties/casa-3/photo_2_2026-11-30_23-19-38.jpg",
-                "/images/properties/casa-3/photo_3_2026-11-30_23-19-38.jpg"
+                "/images/properties/casa-3/photo_2_2026-11-30_23-19-38.jpg"
             ],
             "url": null,
             "available": null,
