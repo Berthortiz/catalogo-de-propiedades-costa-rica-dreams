@@ -3919,6 +3919,490 @@
             "url": null,
             "available": null,
             "oculta": true
+        },
+        {
+            "id": 30,
+            "title": "Casa de lujo con jardín en Heredia",
+            "address": "Heredia, Costa Rica",
+            "city": "Heredia",
+            "listingType": "rent",
+            "price": {
+                "amount": 3000,
+                "currency": "USD",
+                "period": "month"
+            },
+            "pricePerSqFt": null,
+            "propertyType": "house",
+            "specifications": {
+                "bedrooms": 4,
+                "bathrooms": 3,
+                "halfBathrooms": 1,
+                "garage": 5,
+                "coveredGarage": null,
+                "constructionArea": 360,
+                "landArea": 600,
+                "floors": null
+            },
+            "facts": [
+                {
+                    "icon": "bedrooms",
+                    "label": "Habitaciones",
+                    "value": 4,
+                    "unit": ""
+                },
+                {
+                    "icon": "bathrooms",
+                    "label": "Baños",
+                    "value": "3 completos + 1 medio",
+                    "unit": ""
+                },
+                {
+                    "icon": "parking",
+                    "label": "Parqueos",
+                    "value": 5,
+                    "unit": "vehículos"
+                },
+                {
+                    "icon": "area",
+                    "label": "Construcción",
+                    "value": 360,
+                    "unit": "m²"
+                },
+                {
+                    "icon": "area",
+                    "label": "Terreno",
+                    "value": 600,
+                    "unit": "m²"
+                }
+            ],
+            "description": {
+                "summary": "Casa de lujo en Heredia con amplio jardín, cuatro habitaciones, 3.5 baños, cinco espacios de parqueo y áreas generosas para disfrutar en familia.",
+                "sections": [
+                    {
+                        "title": "Áreas sociales y cocina",
+                        "paragraphs": [
+                            "Cuenta con dos salas, comedor amplio y una sala de televisión.",
+                            "La cocina tiene sobres de granito y espacio de alacena."
+                        ]
+                    },
+                    {
+                        "title": "Habitaciones y baños",
+                        "paragraphs": [
+                            "La habitación principal dispone de baño privado y walk-in closet.",
+                            "Dos habitaciones secundarias y una cuarta habitación cuentan con closets integrados; la cuarta tiene baño completo.",
+                            "La casa cuenta con tres baños completos y un medio baño."
+                        ]
+                    },
+                    {
+                        "title": "Jardín y comodidades",
+                        "paragraphs": [
+                            "El amplio jardín ofrece un entorno natural para actividades al aire libre.",
+                            "Dispone de espacio para estacionar hasta cinco vehículos y agua caliente mediante un tanque central.",
+                            "La propiedad tiene 600 m² de terreno y 360 m² de construcción."
+                        ]
+                    }
+                ]
+            },
+            "agent": null,
+            "images": [
+                "/images/properties/casa-delujo-jardin/photo_1_2026-11-30_23-09-25.jpg",
+                "/images/properties/casa-delujo-jardin/photo_2_2026-11-30_23-09-26.jpg",
+                "/images/properties/casa-delujo-jardin/photo_3_2026-11-30_23-09-26.jpg",
+                "/images/properties/casa-delujo-jardin/photo_4_2026-11-30_23-09-26.jpg",
+                "/images/properties/casa-delujo-jardin/photo_5_2026-11-30_23-09-26.jpg",
+                "/images/properties/casa-delujo-jardin/photo_6_2026-11-30_23-09-26.jpg",
+                "/images/properties/casa-delujo-jardin/photo_7_2026-11-30_23-09-26.jpg",
+                "/images/properties/casa-delujo-jardin/photo_8_2026-11-30_23-09-26.jpg",
+                "/images/properties/casa-delujo-jardin/photo_9_2026-11-30_23-09-26.jpg",
+                "/images/properties/casa-delujo-jardin/photo_10_2026-11-30_23-09-26.jpg",
+                "/images/properties/casa-delujo-jardin/photo_11_2026-11-30_23-09-26.jpg",
+                "/images/properties/casa-delujo-jardin/photo_12_2026-11-30_23-09-26.jpg",
+                "/images/properties/casa-delujo-jardin/photo_13_2026-11-30_23-09-26.jpg",
+                "/images/properties/casa-delujo-jardin/photo_14_2026-11-30_23-09-26.jpg",
+                "/images/properties/casa-delujo-jardin/photo_15_2026-11-30_23-09-26.jpg",
+                "/images/properties/casa-delujo-jardin/photo_16_2026-11-30_23-09-26.jpg",
+                "/images/properties/casa-delujo-jardin/photo_17_2026-11-30_23-09-26.jpg",
+                "/images/properties/casa-delujo-jardin/photo_18_2026-11-30_23-09-26.jpg",
+                "/images/properties/casa-delujo-jardin/photo_19_2026-11-30_23-09-26.jpg",
+                "/images/properties/casa-delujo-jardin/photo_20_2026-11-30_23-09-26.jpg",
+                "/images/properties/casa-delujo-jardin/photo_21_2026-11-30_23-09-26.jpg",
+                "/images/properties/casa-delujo-jardin/photo_22_2026-11-30_23-09-26.jpg",
+                "/images/properties/casa-delujo-jardin/photo_23_2026-11-30_23-09-26.jpg",
+                "/images/properties/casa-delujo-jardin/photo_24_2026-11-30_23-09-26.jpg",
+                "/images/properties/casa-delujo-jardin/photo_25_2026-11-30_23-09-26.jpg",
+                "/images/properties/casa-delujo-jardin/photo_26_2026-11-30_23-09-26.jpg",
+                "/images/properties/casa-delujo-jardin/photo_27_2026-11-30_23-09-26.jpg"
+            ],
+            "url": null,
+            "available": null,
+            "oculta": false
+        },
+        {
+            "id": 31,
+            "title": "Casa amueblada en Condominio 3-10 Guachipelín",
+            "address": "Guachipelín, Escazú, San José, Costa Rica",
+            "city": "Escazú",
+            "listingType": "rent",
+            "price": {
+                "amount": 2700,
+                "currency": "USD",
+                "period": "month"
+            },
+            "pricePerSqFt": null,
+            "propertyType": "house",
+            "specifications": {
+                "bedrooms": 3,
+                "serviceBedrooms": null,
+                "ensuiteBedrooms": 1,
+                "bathrooms": 2,
+                "halfBathrooms": 1,
+                "serviceBathrooms": null,
+                "garage": 2,
+                "coveredGarage": 2,
+                "constructionArea": 183,
+                "landArea": null,
+                "floors": 2,
+                "balcony": 1
+            },
+            "facts": [
+                {
+                    "icon": "bedrooms",
+                    "label": "Habitaciones",
+                    "value": 3,
+                    "unit": ""
+                },
+                {
+                    "icon": "bathrooms",
+                    "label": "Baños",
+                    "value": "2 completos + 1 medio",
+                    "unit": ""
+                },
+                {
+                    "icon": "parking",
+                    "label": "Parqueo techado",
+                    "value": 2,
+                    "unit": "vehículos"
+                },
+                {
+                    "icon": "area",
+                    "label": "Construcción",
+                    "value": 183,
+                    "unit": "m²"
+                },
+                {
+                    "icon": "levels",
+                    "label": "Niveles",
+                    "value": 2,
+                    "unit": ""
+                }
+            ],
+            "description": {
+                "summary": "Casa amueblada de tres habitaciones con sala de TV en el condominio 3-10 de Guachipelín. Tiene 183 m² de construcción en dos niveles y se alquila por USD 2.700 al mes.",
+                "sections": [
+                    {
+                        "title": "Primer nivel",
+                        "paragraphs": [
+                            "Cochera techada para dos vehículos.",
+                            "Amplia sala-comedor con aire acondicionado y medio baño para visitas.",
+                            "Cocina con sobres de cuarzo blanco, desayunador y horno, plantilla, microondas con extractor de grasa y lavaplatos.",
+                            "Cuarto de pilas con lavadora y secadora en torre.",
+                            "Jardín trasero con zacate sintético y mueble de bar."
+                        ]
+                    },
+                    {
+                        "title": "Segundo nivel",
+                        "paragraphs": [
+                            "Sala de TV amueblada con sofá y pantalla.",
+                            "Habitación principal con cortinas blackout, techos altos, aire acondicionado, balcón, walk-in closet y baño completo con doble lavamanos e iluminación LED.",
+                            "Dos habitaciones secundarias con cortinas, aire acondicionado y closet cada una; comparten un baño completo."
+                        ]
+                    },
+                    {
+                        "title": "Amenidades del condominio",
+                        "paragraphs": [
+                            "Gimnasio equipado, gimnasio de cross-fit, sala de pilates, sala de masajes, sauna y jacuzzi.",
+                            "Piscinas recreativas y de relajación, cancha de fútbol, cancha de tenis, parque de mascotas y parqueo de visitas.",
+                            "Seguridad 24/7, coworking, guardería, salas de juegos para niños y adultos, ranchos con zona de BBQ, fire pit y mini súper."
+                        ]
+                    }
+                ]
+            },
+            "agent": null,
+            "images": [
+                "/images/properties/casa-cama-azul/photo_1_2026-11-30_23-14-37.jpg",
+                "/images/properties/casa-cama-azul/photo_2_2026-11-30_23-14-38.jpg",
+                "/images/properties/casa-cama-azul/photo_3_2026-11-30_23-14-38.jpg",
+                "/images/properties/casa-cama-azul/photo_4_2026-11-30_23-14-38.jpg",
+                "/images/properties/casa-cama-azul/photo_5_2026-11-30_23-14-38.jpg",
+                "/images/properties/casa-cama-azul/photo_6_2026-11-30_23-14-38.jpg",
+                "/images/properties/casa-cama-azul/photo_7_2026-11-30_23-14-38.jpg",
+                "/images/properties/casa-cama-azul/photo_8_2026-11-30_23-14-38.jpg",
+                "/images/properties/casa-cama-azul/photo_9_2026-11-30_23-14-38.jpg",
+                "/images/properties/casa-cama-azul/photo_10_2026-11-30_23-14-38.jpg",
+                "/images/properties/casa-cama-azul/photo_11_2026-11-30_23-14-38.jpg",
+                "/images/properties/casa-cama-azul/photo_12_2026-11-30_23-14-38.jpg",
+                "/images/properties/casa-cama-azul/photo_13_2026-11-30_23-14-38.jpg",
+                "/images/properties/casa-cama-azul/photo_14_2026-11-30_23-14-38.jpg",
+                "/images/properties/casa-cama-azul/photo_15_2026-11-30_23-14-38.jpg",
+                "/images/properties/casa-cama-azul/photo_16_2026-11-30_23-14-38.jpg",
+                "/images/properties/casa-cama-azul/photo_17_2026-11-30_23-14-38.jpg",
+                "/images/properties/casa-cama-azul/photo_18_2026-11-30_23-14-38.jpg"
+            ],
+            "url": null,
+            "available": null,
+            "oculta": false
+        },
+        {
+            "id": 32,
+            "title": "Casa en condominio con terraza y jardín en Heredia",
+            "address": "Heredia, Costa Rica",
+            "city": "Heredia",
+            "listingType": "rent",
+            "price": {
+                "amount": 1900,
+                "currency": "USD",
+                "period": "month"
+            },
+            "pricePerSqFt": null,
+            "propertyType": "house",
+            "specifications": {
+                "bedrooms": 3,
+                "bathrooms": 2,
+                "halfBathrooms": 1,
+                "garage": 2,
+                "coveredGarage": null,
+                "constructionArea": 194.5,
+                "landArea": 204,
+                "floors": 2
+            },
+            "facts": [
+                {
+                    "icon": "bedrooms",
+                    "label": "Habitaciones",
+                    "value": 3,
+                    "unit": ""
+                },
+                {
+                    "icon": "bathrooms",
+                    "label": "Baños",
+                    "value": "2 completos + 1 medio",
+                    "unit": ""
+                },
+                {
+                    "icon": "parking",
+                    "label": "Parqueos",
+                    "value": 2,
+                    "unit": "espacios"
+                },
+                {
+                    "icon": "area",
+                    "label": "Construcción",
+                    "value": 194.5,
+                    "unit": "m²"
+                },
+                {
+                    "icon": "area",
+                    "label": "Terreno",
+                    "value": 204,
+                    "unit": "m²"
+                },
+                {
+                    "icon": "area",
+                    "label": "Terraza",
+                    "value": 22,
+                    "unit": "m²"
+                },
+                {
+                    "icon": "area",
+                    "label": "Jardín privado",
+                    "value": 40,
+                    "unit": "m²"
+                },
+                {
+                    "icon": "levels",
+                    "label": "Niveles",
+                    "value": 2,
+                    "unit": ""
+                }
+            ],
+            "description": {
+                "summary": "Casa de tres habitaciones en condominio en Heredia, con 194.5 m² de construcción —incluida una terraza de 22 m²—, terreno de 204 m² y jardín privado de 40 m². Alquiler mensual de USD 1.900.",
+                "sections": [
+                    {
+                        "title": "Planta baja",
+                        "paragraphs": [
+                            "Amplia sala-comedor, cocina, medio baño para visitas, oficina y cuarto de pilas.",
+                            "Cuenta con dos jardines, uno de ellos de 40 m², y una terraza de 22 m² con parrilla argentina.",
+                            "Dispone de dos espacios de parqueo con toma de 220 V para vehículo eléctrico."
+                        ]
+                    },
+                    {
+                        "title": "Planta alta",
+                        "paragraphs": [
+                            "La habitación principal tiene walk-in closet, prevista para aire acondicionado y baño completo.",
+                            "Dos habitaciones secundarias cuentan con closet y ventilador de techo; comparten un baño completo.",
+                            "Incluye cortinas blackout y cortinas convencionales."
+                        ]
+                    },
+                    {
+                        "title": "Amenidades del condominio",
+                        "paragraphs": [
+                            "Seguridad 24/7, parqueo de visitas, play para niños y parque de mascotas.",
+                            "Piscina infantil, piscina recreativa, piscina con carril de nado, gimnasio y sala de juegos.",
+                            "Cancha de fútbol, cancha de tenis, cancha multiuso, amplias zonas verdes y casa club con zona de BBQ."
+                        ]
+                    }
+                ]
+            },
+            "agent": null,
+            "images": [
+                "/images/properties/casa-ventilador/photo_1_2026-11-30_23-16-30.jpg",
+                "/images/properties/casa-ventilador/photo_2_2026-11-30_23-16-30.jpg",
+                "/images/properties/casa-ventilador/photo_3_2026-11-30_23-16-30.jpg",
+                "/images/properties/casa-ventilador/photo_4_2026-11-30_23-16-30.jpg",
+                "/images/properties/casa-ventilador/photo_5_2026-11-30_23-16-30.jpg",
+                "/images/properties/casa-ventilador/photo_6_2026-11-30_23-16-30.jpg",
+                "/images/properties/casa-ventilador/photo_7_2026-11-30_23-16-30.jpg",
+                "/images/properties/casa-ventilador/photo_8_2026-11-30_23-16-30.jpg",
+                "/images/properties/casa-ventilador/photo_9_2026-11-30_23-16-30.jpg",
+                "/images/properties/casa-ventilador/photo_10_2026-11-30_23-16-30.jpg",
+                "/images/properties/casa-ventilador/photo_11_2026-11-30_23-16-30.jpg",
+                "/images/properties/casa-ventilador/photo_12_2026-11-30_23-16-30.jpg",
+                "/images/properties/casa-ventilador/photo_13_2026-11-30_23-16-30.jpg",
+                "/images/properties/casa-ventilador/photo_14_2026-11-30_23-16-30.jpg",
+                "/images/properties/casa-ventilador/photo_15_2026-11-30_23-16-30.jpg",
+                "/images/properties/casa-ventilador/photo_16_2026-11-30_23-16-30.jpg",
+                "/images/properties/casa-ventilador/photo_17_2026-11-30_23-16-30.jpg",
+                "/images/properties/casa-ventilador/photo_18_2026-11-30_23-16-30.jpg",
+                "/images/properties/casa-ventilador/photo_19_2026-11-30_23-16-30.jpg",
+                "/images/properties/casa-ventilador/photo_20_2026-11-30_23-16-30.jpg",
+                "/images/properties/casa-ventilador/photo_21_2026-11-30_23-16-30.jpg",
+                "/images/properties/casa-ventilador/photo_22_2026-11-30_23-16-30.jpg",
+                "/images/properties/casa-ventilador/photo_23_2026-11-30_23-16-30.jpg"
+            ],
+            "url": null,
+            "available": null,
+            "oculta": false
+        },
+        {
+            "id": 33,
+            "title": "Casa remodelada con piscina y jardines en El Castillo",
+            "address": "El Castillo, Heredia, Costa Rica",
+            "city": "Heredia",
+            "listingType": "rent",
+            "price": {
+                "amount": 7000,
+                "currency": "USD",
+                "period": "month"
+            },
+            "salePrice": {
+                "amount": 2000000,
+                "currency": "USD"
+            },
+            "pricePerSqFt": null,
+            "propertyType": "house",
+            "specifications": {
+                "bedrooms": 3,
+                "serviceBedrooms": null,
+                "bathrooms": 4,
+                "halfBathrooms": 2,
+                "garage": 3,
+                "coveredGarage": 3,
+                "constructionArea": 1000,
+                "landArea": 6250,
+                "floors": 3
+            },
+            "facts": [
+                {
+                    "icon": "bedrooms",
+                    "label": "Habitaciones",
+                    "value": 3,
+                    "unit": ""
+                },
+                {
+                    "icon": "bathrooms",
+                    "label": "Baños",
+                    "value": "4 completos + 2 medios",
+                    "unit": ""
+                },
+                {
+                    "icon": "parking",
+                    "label": "Parqueo cerrado",
+                    "value": 3,
+                    "unit": "vehículos"
+                },
+                {
+                    "icon": "area",
+                    "label": "Construcción",
+                    "value": 1000,
+                    "unit": "m²"
+                },
+                {
+                    "icon": "area",
+                    "label": "Terreno",
+                    "value": 6250,
+                    "unit": "m²"
+                },
+                {
+                    "icon": "levels",
+                    "label": "Niveles",
+                    "value": 3,
+                    "unit": ""
+                }
+            ],
+            "description": {
+                "summary": "Casa remodelada en El Castillo, Heredia, con 6.250 m² de terreno y 1.000 m² de construcción. Disponible para venta por USD 2.000.000 o alquiler por USD 7.000 al mes.",
+                "sections": [
+                    {
+                        "title": "Área social y jardines",
+                        "paragraphs": [
+                            "Cuenta con piscina temperada bajo techo, un hexágono cerrado ideal para actividades o gimnasio, área de BBQ y bar, y un baño completo.",
+                            "Los extensos jardines incluyen árboles frutales y ornamentales, plantas y huerta.",
+                            "Una terraza permite disfrutar del jardín y de la fauna que visita la propiedad."
+                        ]
+                    },
+                    {
+                        "title": "Primer piso",
+                        "paragraphs": [
+                            "Lobby vehicular, sala principal con chimenea y sala secundaria con conexión al deck.",
+                            "Cocina integrada con comedor privado, área de cafetería, bar interno y walk-in pantry.",
+                            "Terraza-comedor, dos habitaciones secundarias con closet y vistas al jardín o al bosque.",
+                            "Baño completo compartido, medio baño para visitas, dos closets de blancos, bodega bajo gradas y cuarto de pilas amplio."
+                        ]
+                    },
+                    {
+                        "title": "Segundo piso",
+                        "paragraphs": [
+                            "Habitación principal con walk-in closet, baño completo, área de jacuzzi y vistas al bosque y al jardín.",
+                            "Oficina con medio baño, balcón y sala amplia para biblioteca o televisión."
+                        ]
+                    },
+                    {
+                        "title": "Nivel subterráneo",
+                        "paragraphs": [
+                            "Cuarto con baño completo, ideal para cava o cuarto de servicio.",
+                            "Parqueo cerrado para tres vehículos con espacio adicional para más vehículos.",
+                            "Incluye bodega de herramientas, bodega de máquinas y un cuarto de trabajo amplio, iluminado y ventilado."
+                        ]
+                    },
+                    {
+                        "title": "Entorno",
+                        "paragraphs": [
+                            "La propiedad puede ofrecerse con casa de guarda opcional.",
+                            "Entre los animales que visitan la terraza y el jardín se encuentran dantas, monos carablanca, venados, perezosos y tucancillos esmeralda."
+                        ]
+                    }
+                ]
+            },
+            "agent": null,
+            "images": [
+                "/images/properties/casa-3/photo_1_2026-11-30_23-19-38.jpg",
+                "/images/properties/casa-3/photo_2_2026-11-30_23-19-38.jpg",
+                "/images/properties/casa-3/photo_3_2026-11-30_23-19-38.jpg"
+            ],
+            "url": null,
+            "available": null,
+            "oculta": false
         }
     ]
 }
