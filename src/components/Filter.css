@@ -4,6 +4,7 @@ input {
 
 /* Estilos generales del contenedor — ocupa el 100% del espacio de su padre */
 .property-filter-container {
+    display: none;
     width: 100%;
     margin: 40px 0;
     position: relative;

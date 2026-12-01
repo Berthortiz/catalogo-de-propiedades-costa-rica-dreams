@@ -5,6 +5,7 @@
 
 /* Contenedor de la sección bajo el hero — flota sobre el borde inferior del hero */
 .filter-search-container {
+    display: none;
     width: 100%;
     max-width: 1024px; /* 20% más angosto que los 1280px originales */
     margin: -70px auto 40px; /* flota centrado sobre el borde inferior del hero */
