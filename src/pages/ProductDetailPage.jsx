@@ -15,7 +15,7 @@ export default function ProductDetailPage() {
         return <h1>{errorMessage}</h1>
     }
     return (
-        <main className="productoDetailPage__container pt-4 pb-14 px-3 lg:px-10">
+        <main className="productoDetailPage__container pt-4 pb-14 px-3 lg:px-10 lg:pt-10">
             {state?.fromCityPage === true && (
                 <button
                     type="button"
