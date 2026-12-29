@@ -2645,7 +2645,7 @@
             ],
             "url": null,
             "available": null,
-            "oculta": false
+            "oculta": true
         },
         {
             "id": 19,
@@ -2880,7 +2880,7 @@
             ],
             "url": null,
             "available": null,
-            "oculta": false
+            "oculta": true
         },
         {
             "id": 21,
@@ -2999,7 +2999,7 @@
             ],
             "url": null,
             "available": null,
-            "oculta": false
+            "oculta": true
         },
         {
             "id": 22,
