@@ -116,6 +116,7 @@ const filterCriteria = {
     priceTier: (product, chosen, priceTiers) => {
         const tier = priceTiers.find((option) => option.id === chosen)
         if (!tier) return false
+        if ((product.price?.currency ?? "USD") !== "USD") return false
         const price = product.price?.amount ?? 0
         return price >= tier.min && (tier.max === null || price <= tier.max)
     },
@@ -166,6 +167,7 @@ export function buildFilterOptions(products, filters) {
     // Precios de alquiler dentro de la provincia y ciudad elegidas
     const rentalPrices = products
         .filter((product) => isRental(product))
+        .filter((product) => (product.price?.currency ?? "USD") === "USD")
         .filter((product) => filters.province === "all" || getFilterProvince(product) === filters.province)
         .filter((product) => filters.city === "all" || getCity(product) === filters.city)
         .map((product) => product.price?.amount)

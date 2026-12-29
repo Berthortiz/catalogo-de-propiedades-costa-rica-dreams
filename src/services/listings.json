@@ -4403,6 +4403,347 @@
             "url": null,
             "available": null,
             "oculta": false
+        },
+        {
+            "id": 34,
+            "title": "Hermosa casa moderna cerca de Más x Menos en San Pablo de Heredia",
+            "address": "San Pablo, Heredia, Heredia, Costa Rica",
+            "city": "San Pablo",
+            "listingType": "rent",
+            "price": {
+                "amount": 675000,
+                "currency": "CRC",
+                "period": "month"
+            },
+            "pricePerSqFt": null,
+            "propertyType": "house",
+            "specifications": {
+                "bedrooms": 3,
+                "serviceBedrooms": null,
+                "ensuiteBedrooms": 1,
+                "bathrooms": 2,
+                "halfBathrooms": 1,
+                "serviceBathrooms": null,
+                "garage": 2,
+                "coveredGarage": 2,
+                "constructionArea": 150,
+                "landArea": null,
+                "floors": 2,
+                "balcony": 1
+            },
+            "facts": [
+                {
+                    "icon": "bedrooms",
+                    "label": "Habitaciones",
+                    "value": 3,
+                    "unit": ""
+                },
+                {
+                    "icon": "bathrooms",
+                    "label": "Baños",
+                    "value": "2 completos + 1 medio",
+                    "unit": ""
+                },
+                {
+                    "icon": "parking",
+                    "label": "Parqueos techados",
+                    "value": 2,
+                    "unit": ""
+                },
+                {
+                    "icon": "area",
+                    "label": "Construcción",
+                    "value": 150,
+                    "unit": "m²"
+                },
+                {
+                    "icon": "levels",
+                    "label": "Niveles",
+                    "value": 2,
+                    "unit": ""
+                },
+                {
+                    "icon": "amenity",
+                    "label": "Mantenimiento",
+                    "value": "Incluido",
+                    "unit": "en el alquiler"
+                }
+            ],
+            "description": {
+                "summary": "Casa moderna en alquiler a 400 metros del Más x Menos de San Pablo de Heredia. Tiene 150 m² de construcción, tres dormitorios, 2.5 baños y dos cocheras techadas. El alquiler mensual es de ₡675.000 e incluye la cuota de mantenimiento. No amueblada.",
+                "sections": [
+                    {
+                        "title": "Distribución y espacios",
+                        "paragraphs": [
+                            "Casa de dos plantas con sala-comedor y puertas corredizas hacia la terraza y el patio.",
+                            "La cocina cuenta con muebles de melamina y sobre de cuarzo.",
+                            "Tiene dos cocheras bajo techo y 150 m² de construcción."
+                        ]
+                    },
+                    {
+                        "title": "Dormitorios y acabados",
+                        "paragraphs": [
+                            "Dispone de tres dormitorios con closets en melamina. El dormitorio principal tiene baño privado, balcón y walk-in closet.",
+                            "Cuenta con dos baños completos y un medio baño, equipados con accesorios, muebles y puertas de vidrio temperado."
+                        ]
+                    },
+                    {
+                        "title": "Servicios",
+                        "paragraphs": [
+                            "Incluye agua caliente y cuarto de pilas con conexión de 220V para secadora.",
+                            "La casa se alquila sin amueblar."
+                        ]
+                    },
+                    {
+                        "title": "Seguridad y amenidades",
+                        "paragraphs": [
+                            "El proyecto cuenta con cerramiento perimetral electrificado, caseta de vigilancia y seguridad las 24 horas.",
+                            "Entre sus amenidades ofrece gimnasio, piscina y casa club, ranchos BBQ, salas de coworking, cancha de fútbol, áreas de juegos infantiles, sala de juegos, parque para mascotas, planta de tratamiento y parqueo para visitas."
+                        ]
+                    }
+                ]
+            },
+            "agent": null,
+            "images": [
+                "/images/properties/hermosa-casa-moderna/photo_1_2026-12-28_23-42-43.jpg",
+                "/images/properties/hermosa-casa-moderna/photo_2_2026-12-28_23-42-43.jpg",
+                "/images/properties/hermosa-casa-moderna/photo_3_2026-12-28_23-42-43.jpg",
+                "/images/properties/hermosa-casa-moderna/photo_4_2026-12-28_23-42-43.jpg",
+                "/images/properties/hermosa-casa-moderna/photo_5_2026-12-28_23-42-43.jpg",
+                "/images/properties/hermosa-casa-moderna/photo_6_2026-12-28_23-42-43.jpg",
+                "/images/properties/hermosa-casa-moderna/photo_7_2026-12-28_23-42-43.jpg",
+                "/images/properties/hermosa-casa-moderna/photo_8_2026-12-28_23-42-43.jpg",
+                "/images/properties/hermosa-casa-moderna/photo_9_2026-12-28_23-42-43.jpg",
+                "/images/properties/hermosa-casa-moderna/photo_10_2026-12-28_23-42-43.jpg"
+            ],
+            "url": null,
+            "available": null,
+            "oculta": false
+        },
+        {
+            "id": 35,
+            "title": "Hermosa casa en alquiler en Santa Lucía de Barva",
+            "address": "Santa Lucía, Barva, Heredia, Costa Rica",
+            "city": "Barva",
+            "listingType": "rent",
+            "price": {
+                "amount": 700000,
+                "currency": "CRC",
+                "period": "month"
+            },
+            "pricePerSqFt": null,
+            "propertyType": "house",
+            "specifications": {
+                "bedrooms": 3,
+                "serviceBedrooms": null,
+                "ensuiteBedrooms": 1,
+                "bathrooms": 2,
+                "halfBathrooms": 1,
+                "serviceBathrooms": null,
+                "garage": 2,
+                "coveredGarage": 2,
+                "constructionArea": 225,
+                "landArea": 325,
+                "floors": 2
+            },
+            "facts": [
+                {
+                    "icon": "bedrooms",
+                    "label": "Habitaciones",
+                    "value": 3,
+                    "unit": ""
+                },
+                {
+                    "icon": "bathrooms",
+                    "label": "Baños",
+                    "value": "2 completos + 1 medio",
+                    "unit": ""
+                },
+                {
+                    "icon": "parking",
+                    "label": "Parqueos techados",
+                    "value": 2,
+                    "unit": ""
+                },
+                {
+                    "icon": "area",
+                    "label": "Construcción",
+                    "value": 225,
+                    "unit": "m²"
+                },
+                {
+                    "icon": "area",
+                    "label": "Terreno",
+                    "value": 325,
+                    "unit": "m²"
+                },
+                {
+                    "icon": "levels",
+                    "label": "Niveles",
+                    "value": 2,
+                    "unit": ""
+                },
+                {
+                    "icon": "area",
+                    "label": "Rancho",
+                    "value": 30,
+                    "unit": "m²"
+                },
+                {
+                    "icon": "area",
+                    "label": "Patio",
+                    "value": 100,
+                    "unit": "m²"
+                },
+                {
+                    "icon": "area",
+                    "label": "Frente",
+                    "value": 16,
+                    "unit": "m"
+                }
+            ],
+            "description": {
+                "summary": "Casa amplia en alquiler en Santa Lucía de Barva, Heredia, con 225 m² de construcción principal, rancho de 30 m² y patio de 100 m². Tiene tres dormitorios, 2.5 baños, dos cocheras techadas y espacio adicional para vehículos. Alquiler mensual: ₡700.000.",
+                "sections": [
+                    {
+                        "title": "Áreas sociales y exteriores",
+                        "paragraphs": [
+                            "La sala-comedor es amplia y cuenta con iluminación natural. La cocina tiene plantilla de inducción, muebles de melamina y sobre de cuarzo.",
+                            "Dispone de una amplia terraza ideal para sala de TV u oficina, además de un rancho de 30 m² para actividades familiares o con amigos y un patio de 100 m² con baño social.",
+                            "La propiedad tiene 325 m² de lote, 16 metros de frente y aproximadamente 225 m² de construcción distribuidos en dos plantas."
+                        ]
+                    },
+                    {
+                        "title": "Dormitorios y acabados",
+                        "paragraphs": [
+                            "Cuenta con tres dormitorios; dos tienen closets en melamina. El dormitorio principal dispone de closet y baño privado.",
+                            "Tiene 2.5 baños con accesorios y muebles en melamina."
+                        ]
+                    },
+                    {
+                        "title": "Parqueo y servicios",
+                        "paragraphs": [
+                            "Incluye dos cocheras bajo techo y espacio para estacionar más vehículos.",
+                            "Cuenta con agua caliente en toda la casa y cuarto de pilas con conexión de 220V para secadora."
+                        ]
+                    },
+                    {
+                        "title": "Ubicación y entorno",
+                        "paragraphs": [
+                            "Ubicada en una zona tranquila de Santa Lucía de Barva, cerca de todo: a 700 metros del Automercado y a 500 metros de plazas comerciales con restaurantes y tiendas.",
+                            "Hay juegos infantiles y zonas verdes cerca. La propiedad cuenta con cerramiento perimetral en todo el terreno."
+                        ]
+                    }
+                ]
+            },
+            "agent": null,
+            "images": [
+                "/images/properties/hersoma-7000/photo_1_2026-12-28_23-45-29.jpg",
+                "/images/properties/hersoma-7000/photo_2_2026-12-28_23-45-30.jpg",
+                "/images/properties/hersoma-7000/photo_3_2026-12-28_23-45-30.jpg",
+                "/images/properties/hersoma-7000/photo_4_2026-12-28_23-45-30.jpg",
+                "/images/properties/hersoma-7000/photo_5_2026-12-28_23-45-30.jpg",
+                "/images/properties/hersoma-7000/photo_6_2026-12-28_23-45-30.jpg",
+                "/images/properties/hersoma-7000/photo_7_2026-12-28_23-45-30.jpg",
+                "/images/properties/hersoma-7000/photo_8_2026-12-28_23-45-30.jpg",
+                "/images/properties/hersoma-7000/photo_9_2026-12-28_23-45-30.jpg"
+            ],
+            "url": null,
+            "available": null,
+            "oculta": false
+        },
+        {
+            "id": 36,
+            "title": "Hermosa casa de dos plantas en condominio en San Pablo",
+            "address": "San Pablo, Heredia, Heredia, Costa Rica",
+            "city": "San Pablo",
+            "listingType": "rent",
+            "price": {
+                "amount": 580000,
+                "currency": "CRC",
+                "period": "month"
+            },
+            "pricePerSqFt": null,
+            "propertyType": "house",
+            "specifications": {
+                "bedrooms": 3,
+                "serviceBedrooms": null,
+                "ensuiteBedrooms": 1,
+                "bathrooms": 2,
+                "halfBathrooms": 1,
+                "serviceBathrooms": null,
+                "garage": 2,
+                "coveredGarage": 2,
+                "constructionArea": null,
+                "landArea": null,
+                "floors": 2
+            },
+            "facts": [
+                {
+                    "icon": "bedrooms",
+                    "label": "Habitaciones",
+                    "value": 3,
+                    "unit": ""
+                },
+                {
+                    "icon": "bathrooms",
+                    "label": "Baños",
+                    "value": "2 completos + 1 medio",
+                    "unit": ""
+                },
+                {
+                    "icon": "parking",
+                    "label": "Cocheras",
+                    "value": 2,
+                    "unit": ""
+                },
+                {
+                    "icon": "levels",
+                    "label": "Niveles",
+                    "value": 2,
+                    "unit": ""
+                }
+            ],
+            "description": {
+                "summary": "Casa de dos plantas en condominio en San Pablo de Heredia. Tiene tres dormitorios, 2.5 baños, dos cocheras y cocina con desayunador de granito. Alquiler mensual: ₡580.000.",
+                "sections": [
+                    {
+                        "title": "Distribución y acabados",
+                        "paragraphs": [
+                            "Cuenta con tres dormitorios; el principal tiene baño privado y un vestidor pequeño.",
+                            "La cocina tiene muebles y desayunador con sobre de granito. La casa cuenta con piso de cerámica, sala amplia, lámparas, terraza, patio, agua caliente en toda la casa y área de pilas.",
+                            "Tiene dos cocheras, 2.5 baños y techo de teja asfáltica."
+                        ]
+                    },
+                    {
+                        "title": "Condominio",
+                        "paragraphs": [
+                            "El condominio tiene una única entrada, seguridad las 24 horas, calles adoquinadas y cerramiento perimetral.",
+                            "Dispone de rancho para fiestas y área de juegos infantiles."
+                        ]
+                    },
+                    {
+                        "title": "Ubicación",
+                        "paragraphs": [
+                            "Se ubica a 500 metros del AyA en San Pablo de Heredia, cerca de supermercados, centros de salud, farmacias y otros servicios."
+                        ]
+                    }
+                ]
+            },
+            "agent": null,
+            "images": [
+                "/images/properties/hermosa-3/photo_1_2026-12-28_23-47-12.jpg",
+                "/images/properties/hermosa-3/photo_2_2026-12-28_23-47-12.jpg",
+                "/images/properties/hermosa-3/photo_3_2026-12-28_23-47-12.jpg",
+                "/images/properties/hermosa-3/photo_4_2026-12-28_23-47-13.jpg",
+                "/images/properties/hermosa-3/photo_5_2026-12-28_23-47-13.jpg",
+                "/images/properties/hermosa-3/photo_6_2026-12-28_23-47-13.jpg",
+                "/images/properties/hermosa-3/photo_7_2026-12-28_23-47-13.jpg",
+                "/images/properties/hermosa-3/photo_8_2026-12-28_23-47-13.jpg"
+            ],
+            "url": null,
+            "available": null,
+            "oculta": false
         }
     ]
 }
