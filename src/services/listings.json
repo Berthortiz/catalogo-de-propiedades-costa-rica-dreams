@@ -4744,6 +4744,231 @@
             "url": null,
             "available": null,
             "oculta": false
+        },
+        {
+            "id": 37,
+            "title": "Casa de 3 habitaciones + Oficina en Alquiler, Bello Horizonte de Escazú",
+            "address": "Bello Horizonte, Escazú, San José, Costa Rica",
+            "city": "Escazú",
+            "listingType": "rent",
+            "price": {
+                "amount": 2000,
+                "currency": "USD",
+                "period": "month"
+            },
+            "pricePerSqFt": null,
+            "propertyType": "house",
+            "specifications": {
+                "bedrooms": 3,
+                "serviceBedrooms": null,
+                "ensuiteBedrooms": 1,
+                "bathrooms": 2,
+                "halfBathrooms": 1,
+                "serviceBathrooms": null,
+                "garage": 2,
+                "coveredGarage": 2,
+                "constructionArea": 220,
+                "landArea": 198,
+                "floors": 2
+            },
+            "facts": [
+                {
+                    "icon": "bedrooms",
+                    "label": "Habitaciones",
+                    "value": 3,
+                    "unit": ""
+                },
+                {
+                    "icon": "bathrooms",
+                    "label": "Baños",
+                    "value": "2 completos + 1 medio",
+                    "unit": ""
+                },
+                {
+                    "icon": "parking",
+                    "label": "Parqueos techados",
+                    "value": 2,
+                    "unit": ""
+                },
+                {
+                    "icon": "area",
+                    "label": "Construcción",
+                    "value": 220,
+                    "unit": "m²"
+                },
+                {
+                    "icon": "area",
+                    "label": "Terreno",
+                    "value": 198,
+                    "unit": "m²"
+                },
+                {
+                    "icon": "levels",
+                    "label": "Niveles",
+                    "value": 2,
+                    "unit": ""
+                },
+                {
+                    "icon": "security",
+                    "label": "Seguridad",
+                    "value": "24/7",
+                    "unit": ""
+                }
+            ],
+            "description": {
+                "summary": "Casa de dos niveles en alquiler en Condominio Tirreno, Bello Horizonte de Escazú. Cuenta con 198 m² de terreno, 220 m² de construcción, 3 habitaciones, oficina cerrada, 2.5 baños y 2 espacios de parqueo techados. Alquiler mensual: $2.000.",
+                "sections": [
+                    {
+                        "title": "Primer nivel",
+                        "paragraphs": [
+                            "Sala comedor y cocina integrada con sobres en granito, desayunador, plantilla, extractor de grasa y horno empotrado.",
+                            "Cuenta con 1/2 baño de visitas, bodega, cuarto de pilas con centro de lavado en torre y entrada independiente.",
+                            "Incluye terraza techada con área de bar, bomba y tanque de captación de agua potable, además de 2 espacios de parqueo techados."
+                        ]
+                    },
+                    {
+                        "title": "Segundo nivel",
+                        "paragraphs": [
+                            "Habitación principal con A/C, walk-in closet, balcón techado con vista al parque y baño completo con jacuzzi y ducha.",
+                            "Dispone de 2 habitaciones secundarias con su closet que comparten 1 baño completo, además de oficina cerrada, closet de blancos y ático."
+                        ]
+                    },
+                    {
+                        "title": "Condominio Tirreno",
+                        "paragraphs": [
+                            "El condominio ofrece seguridad 24/7, gimnasio, casa club, 2.000 m² de zonas verdes y parque de mascotas.",
+                            "También cuenta con piscina temperada, piscina de niños y parqueo de visitas."
+                        ]
+                    }
+                ]
+            },
+            "agent": null,
+            "images": [
+                "/images/properties/oficina-en-alquiler/photo_1_2026-12-29_18-12-18.jpg",
+                "/images/properties/oficina-en-alquiler/photo_2_2026-12-29_18-12-19.jpg",
+                "/images/properties/oficina-en-alquiler/photo_3_2026-12-29_18-12-19.jpg",
+                "/images/properties/oficina-en-alquiler/photo_4_2026-12-29_18-12-19.jpg",
+                "/images/properties/oficina-en-alquiler/photo_5_2026-12-29_18-12-19.jpg",
+                "/images/properties/oficina-en-alquiler/photo_6_2026-12-29_18-12-19.jpg",
+                "/images/properties/oficina-en-alquiler/photo_7_2026-12-29_18-12-19.jpg",
+                "/images/properties/oficina-en-alquiler/photo_8_2026-12-29_18-12-19.jpg",
+                "/images/properties/oficina-en-alquiler/photo_9_2026-12-29_18-12-19.jpg",
+                "/images/properties/oficina-en-alquiler/photo_10_2026-12-29_18-12-19.jpg",
+                "/images/properties/oficina-en-alquiler/photo_11_2026-12-29_18-12-19.jpg",
+                "/images/properties/oficina-en-alquiler/photo_12_2026-12-29_18-12-19.jpg",
+                "/images/properties/oficina-en-alquiler/photo_13_2026-12-29_18-12-19.jpg",
+                "/images/properties/oficina-en-alquiler/photo_14_2026-12-29_18-12-19.jpg",
+                "/images/properties/oficina-en-alquiler/photo_15_2026-12-29_18-12-19.jpg",
+                "/images/properties/oficina-en-alquiler/photo_16_2026-12-29_18-12-19.jpg",
+                "/images/properties/oficina-en-alquiler/photo_17_2026-12-29_18-12-19.jpg",
+                "/images/properties/oficina-en-alquiler/photo_18_2026-12-29_18-12-19.jpg",
+                "/images/properties/oficina-en-alquiler/photo_19_2026-12-29_18-12-19.jpg",
+                "/images/properties/oficina-en-alquiler/photo_20_2026-12-29_18-12-19.jpg"
+            ],
+            "url": null,
+            "available": null,
+            "oculta": false
+        },
+        {
+            "id": 38,
+            "title": "Apartamento con línea blanca de 1 habitación en Escazú Village",
+            "address": "Escazú Village, Escazú, San José, Costa Rica",
+            "city": "Escazú",
+            "listingType": "rent",
+            "price": {
+                "amount": 1350,
+                "currency": "USD",
+                "period": "month"
+            },
+            "pricePerSqFt": null,
+            "propertyType": "apartment",
+            "specifications": {
+                "bedrooms": 1,
+                "serviceBedrooms": null,
+                "ensuiteBedrooms": 1,
+                "bathrooms": 1,
+                "halfBathrooms": null,
+                "serviceBathrooms": null,
+                "garage": 1,
+                "coveredGarage": 1,
+                "constructionArea": 70,
+                "landArea": null,
+                "floors": 1
+            },
+            "facts": [
+                {
+                    "icon": "bedrooms",
+                    "label": "Habitaciones",
+                    "value": 1,
+                    "unit": ""
+                },
+                {
+                    "icon": "bathrooms",
+                    "label": "Baños",
+                    "value": 1,
+                    "unit": ""
+                },
+                {
+                    "icon": "parking",
+                    "label": "Parqueo en sótano",
+                    "value": 1,
+                    "unit": ""
+                },
+                {
+                    "icon": "area",
+                    "label": "Construcción",
+                    "value": 70,
+                    "unit": "m²"
+                },
+                {
+                    "icon": "levels",
+                    "label": "Niveles",
+                    "value": 1,
+                    "unit": ""
+                },
+                {
+                    "icon": "security",
+                    "label": "Seguridad",
+                    "value": "24/7",
+                    "unit": ""
+                }
+            ],
+            "description": {
+                "summary": "Apartamento con línea blanca de 1 habitación en alquiler en el Condominio Escazú Village. Cuenta con 70 m² en un solo nivel, terraza trasera con acceso directo a la zona de piscina y 1 parqueo en sótano. Alquiler mensual: $1.350.",
+                "sections": [
+                    {
+                        "title": "Distribución y equipamiento",
+                        "paragraphs": [
+                            "Sala comedor y cocina con desayunador con sobres en cuarzo, equipada con plantilla de 4 discos, extractor de grasa, horno, microondas y refrigerador de dos puertas.",
+                            "Cuenta con habitación principal con walk-in closet, A/C y cortinas tipo black out, 1 baño completo y cuarto de pilas con centro de lavado en torre.",
+                            "Dispone de terraza trasera con acceso directo a la zona de piscina y 1 espacio de parqueo en sótano."
+                        ]
+                    },
+                    {
+                        "title": "Condominio Escazú Village",
+                        "paragraphs": [
+                            "Ofrece piscina con carril de nado, área de BBQ, play de niños, gimnasio, co-working y sala de juegos.",
+                            "Además cuenta con centro comercial, zona de restaurantes, 6 ascensores, elegante lobby y seguridad 24/7."
+                        ]
+                    }
+                ]
+            },
+            "agent": null,
+            "images": [
+                "/images/properties/apartamento-linea/photo_1_2026-12-29_18-47-15.jpg",
+                "/images/properties/apartamento-linea/photo_2_2026-12-29_18-47-15.jpg",
+                "/images/properties/apartamento-linea/photo_3_2026-12-29_18-47-15.jpg",
+                "/images/properties/apartamento-linea/photo_4_2026-12-29_18-47-15.jpg",
+                "/images/properties/apartamento-linea/photo_5_2026-12-29_18-47-15.jpg",
+                "/images/properties/apartamento-linea/photo_6_2026-12-29_18-47-15.jpg",
+                "/images/properties/apartamento-linea/photo_7_2026-12-29_18-47-15.jpg",
+                "/images/properties/apartamento-linea/photo_8_2026-12-29_18-47-15.jpg",
+                "/images/properties/apartamento-linea/photo_9_2026-12-29_18-47-15.jpg",
+                "/images/properties/apartamento-linea/photo_10_2026-12-29_18-47-15.jpg"
+            ],
+            "url": null,
+            "available": null,
+            "oculta": false
         }
     ]
 }
