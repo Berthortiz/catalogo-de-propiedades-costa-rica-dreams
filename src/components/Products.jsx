@@ -114,11 +114,29 @@ export default function Products() {
       <header className="properties-heading">
         <div>
           <span className="properties-eyebrow">COSTA RICA</span>
-          <h1>{hasSharedIds ? 'Selección de propiedades' : 'Propiedades'}</h1>
+          <h1>Propiedades</h1>
         </div>
-        <span className="properties-count">
-          {displayedProducts.length} {displayedProducts.length === 1 ? 'propiedad' : 'propiedades'}
-        </span>
+        <div className="properties-heading__meta">
+          <span className="properties-count">
+            {displayedProducts.length} {displayedProducts.length === 1 ? 'propiedad' : 'propiedades'}
+          </span>
+          {!hasSharedIds && (
+            <button
+              type="button"
+              className={`selection-secret-trigger${selectionMode ? ' selection-secret-trigger--active' : ''}`}
+              onClick={() => setSelectionMode((prev) => !prev)}
+              aria-label={selectionMode ? 'Desactivar modo selección' : 'Activar modo selección'}
+              aria-pressed={selectionMode}
+              title={selectionMode ? 'Desactivar modo selección' : 'Seleccionar propiedades'}
+            >
+              <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <path d="m12 15 2 2 4-4" />
+                <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+                <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+              </svg>
+            </button>
+          )}
+        </div>
       </header>
 
       {!hasSharedIds && <Filter />}
@@ -126,29 +144,9 @@ export default function Products() {
       <PropertiesGrid
         products={displayedProducts}
         selectionMode={isSelectionActive}
-        selectedIds={selectedIds}
+        selectedIds={isSelectionActive ? selectedIds : []}
         onToggleSelect={handleToggleSelect}
       />
-
-      {!hasSharedIds && (
-        <div className="selection-secret-container">
-          <button
-            type="button"
-            className={`selection-secret-trigger${selectionMode ? ' selection-secret-trigger--active' : ''}`}
-            onClick={() => setSelectionMode((prev) => !prev)}
-            aria-label={selectionMode ? 'Desactivar modo selección' : 'Activar modo selección'}
-            title={selectionMode ? 'Desactivar modo selección' : 'Modo selección'}
-          >
-            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-              <rect x="3" y="5" width="6" height="6" rx="1" />
-              <path d="m3 17 2 2 4-4" />
-              <path d="M13 6h8" />
-              <path d="M13 12h8" />
-              <path d="M13 18h8" />
-            </svg>
-          </button>
-        </div>
-      )}
 
       {isSelectionActive && (
         <aside className="selection-toolbar" aria-label="Acciones de selección">

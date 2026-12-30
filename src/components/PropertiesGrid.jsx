@@ -33,7 +33,7 @@ function PropertyCard({
 
   return (
     <li
-      className={`property-card${selectionMode ? ' property-card--selectable' : ''}${isSelected ? ' property-card--selected' : ''}`}
+      className={`property-card${selectionMode ? ' property-card--selectable' : ''}${selectionMode && isSelected ? ' property-card--selected' : ''}`}
       onClick={handleCardClick}
     >
       {product.agent && <header className="property-agent">
@@ -127,7 +127,7 @@ export default function PropertiesGrid({
             fromCityPage={fromCityPage}
             cityName={cityName}
             selectionMode={selectionMode}
-            isSelected={selectedIds.includes(String(product.id))}
+            isSelected={selectionMode && selectedIds.includes(String(product.id))}
             onToggleSelect={onToggleSelect}
           />
         ))}
