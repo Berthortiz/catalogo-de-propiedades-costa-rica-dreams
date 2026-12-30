@@ -381,3 +381,161 @@
     background-color: var(--color-primary);
     border-radius: 2px;
 }
+
+/* ============================================================
+   Modo selección discreto y barra flotante para compartir
+   ============================================================ */
+.properties-page--selecting {
+    padding-bottom: 7rem;
+}
+
+.property-card--selectable {
+    cursor: pointer;
+    user-select: none;
+}
+
+.property-card--selected {
+    border-color: #168b68;
+    box-shadow: 0 0 0 2px #168b68, 0 10px 25px -8px #168b6840;
+}
+
+.property-select-badge {
+    position: absolute;
+    z-index: 2;
+    top: .7rem;
+    left: .7rem;
+    display: grid;
+    width: 26px;
+    height: 26px;
+    place-items: center;
+    border: 2px solid #fff;
+    border-radius: 50%;
+    background: #0000004d;
+    color: #fff;
+    transition: background .15s ease, transform .15s ease;
+}
+
+.property-select-badge--checked {
+    border-color: #168b68;
+    background: #168b68;
+    transform: scale(1.06);
+}
+
+.selection-secret-container {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 3.5rem;
+    padding-top: 1rem;
+}
+
+.selection-secret-trigger {
+    display: inline-flex;
+    width: 28px;
+    height: 28px;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: transparent;
+    color: #68717b;
+    cursor: pointer;
+    opacity: .2;
+    transition: opacity .2s ease, background .2s ease, color .2s ease;
+}
+
+.selection-secret-trigger:hover,
+.selection-secret-trigger--active {
+    opacity: .85;
+    background: #eef1f4;
+    color: #202832;
+}
+
+.selection-toolbar {
+    position: fixed;
+    z-index: 50;
+    bottom: 1.25rem;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    max-width: calc(100vw - 2rem);
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: .75rem 1rem;
+    padding: .75rem 1.15rem;
+    border: 1px solid #d7dde3;
+    border-radius: 999px;
+    background: #202832f2;
+    color: #fff;
+    box-shadow: 0 12px 32px -6px #00000059;
+    backdrop-filter: blur(8px);
+}
+
+.selection-toolbar__count {
+    font-size: .85rem;
+    white-space: nowrap;
+}
+
+.selection-toolbar__actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: .5rem;
+}
+
+.selection-toolbar__btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: .45rem .85rem;
+    border: 0;
+    border-radius: 999px;
+    font-size: .8rem;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    transition: opacity .15s ease, background .15s ease;
+}
+
+.selection-toolbar__btn:disabled,
+.selection-toolbar__btn--disabled {
+    opacity: .45;
+    cursor: not-allowed;
+}
+
+.selection-toolbar__btn--primary {
+    background: #fff;
+    color: #202832;
+}
+
+.selection-toolbar__btn--primary:hover:not(:disabled) {
+    background: #edf1f4;
+}
+
+.selection-toolbar__btn--whatsapp {
+    background: #168b68;
+    color: #fff;
+}
+
+.selection-toolbar__btn--whatsapp:hover:not(.selection-toolbar__btn--disabled) {
+    background: #116f53;
+}
+
+.selection-toolbar__btn--ghost {
+    background: #ffffff1a;
+    color: #fff;
+}
+
+.selection-toolbar__btn--ghost:hover {
+    background: #ffffff30;
+}
+
+@media (max-width: 640px) {
+    .selection-toolbar {
+        width: calc(100vw - 1.5rem);
+        border-radius: 16px;
+        padding: .75rem .9rem;
+    }
+}

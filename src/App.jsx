@@ -6,8 +6,11 @@ import './App.css'
 const PROPERTY_HEADER_STORAGE_KEY = 'cityPropertyHeaderHiddenPath'
 
 function App() {
-  const { pathname, state } = useLocation()
+  const { pathname, search, state } = useLocation()
   const isIndependentCityPage = /^\/ciudades\/[^/]+\/?$/.test(pathname)
+  const isSharedSelectionPage =
+    /^\/products\/?$/.test(pathname) &&
+    new URLSearchParams(search).has('ids')
   const isPropertyPage = /^\/products\/[^/]+\/?$/.test(pathname)
   const persistedPropertyPath = localStorage.getItem(PROPERTY_HEADER_STORAGE_KEY)
   const isPropertyOpenedFromCity =
@@ -32,7 +35,7 @@ function App() {
 
   return (
     <>
-      {!isIndependentCityPage && !isPropertyOpenedFromCity && <Header />}
+      {!isIndependentCityPage && !isPropertyOpenedFromCity && !isSharedSelectionPage && <Header />}
     </>
   )
 }
